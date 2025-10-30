@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.log
+# data exports you don't want versioned (keep tasks.csv tracked though)
+data/*.bak
+data/*.tmp
